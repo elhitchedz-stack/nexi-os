@@ -1,0 +1,115 @@
+name: nexi_os
+description: A production-ready Android AI assistant project using Flutter with modern Material 3 UI, AI chat, voice assistant, and more.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  riverpod: ^2.4.0
+  flutter_riverpod: ^2.4.0
+  riverpod_generator: ^2.3.0
+
+  # Navigation
+  go_router: ^13.0.0
+
+  # UI & Design
+  google_fonts: ^6.0.0
+  flutter_svg: ^2.0.0
+  cached_network_image: ^3.3.0
+  loading_animation_widget: ^1.2.0
+  flutter_animated_dialog: ^2.1.1
+  shimmer: ^3.0.0
+
+  # Firebase
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.15.0
+  firebase_firestore: ^4.14.0
+  firebase_storage: ^11.6.0
+  firebase_messaging: ^14.7.0
+  firebase_analytics: ^10.7.0
+  firebase_crashlytics: ^3.4.0
+
+  # Local Database
+  sqflite: ^2.3.0
+  path: ^1.8.0
+  path_provider: ^2.1.0
+
+  # Voice & Audio
+  speech_to_text: ^6.4.0
+  flutter_tts: ^8.0.1
+  record: ^5.0.0
+  audio_session: ^0.1.0
+
+  # AI & Networking
+  http: ^1.1.0
+  dio: ^5.3.0
+  web_socket_channel: ^2.4.0
+
+  # Date & Time
+  intl: ^0.19.0
+  table_calendar: ^3.0.0
+
+  # File Management
+  file_picker: ^6.0.0
+  path_provider_android: ^2.2.0
+  path_provider_ios: ^2.1.0
+
+  # Permissions
+  permission_handler: ^11.4.0
+
+  # Security
+  flutter_secure_storage: ^9.0.0
+  crypto: ^3.0.0
+
+  # Email
+  mailer: ^6.1.0
+  email_validator: ^2.1.0
+
+  # Utilities
+  uuid: ^4.0.0
+  logger: ^2.0.0
+  get_it: ^7.6.0
+  freezed_annotation: ^2.4.0
+  json_annotation: ^4.8.0
+
+  # Notifications
+  awesome_notifications: ^0.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.0
+  riverpod_generator: ^2.3.0
+  freezed: ^2.4.0
+  json_serializable: ^6.7.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/fonts/
+
+  fonts:
+    - family: GoogleSans
+      fonts:
+        - asset: assets/fonts/GoogleSans-Regular.ttf
+        - asset: assets/fonts/GoogleSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/GoogleSans-Italic.ttf
+          style: italic
